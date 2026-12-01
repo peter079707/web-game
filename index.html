@@ -31,12 +31,43 @@
       href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-  </head>
+    <script type="module" crossorigin src="./index-ByOW0Wut.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-DuPo6q9C.css">
+  <link rel="manifest" href="./manifest.webmanifest"></head>
   <body
     class="bg-[#0b1014] text-[#e8eef2] antialiased selection:bg-amber-500/30"
     style="margin: 0; background-color: #0b1014; color: #e8eef2"
   >
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+    <div id="root">
+      <div
+        style="
+          min-height: 100vh;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: 24px;
+          background: #0b1014;
+          color: #f59e0b;
+          font-family: system-ui, sans-serif;
+          text-align: center;
+        "
+      >
+        <div>
+          <div style="font-size: 24px; font-weight: 700; letter-spacing: 0.16em">TEGRA 3D</div>
+          <div id="tegra-boot-msg" style="margin-top: 8px; font-size: 13px; color: #94a3b8">
+            Memuat game...
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.addEventListener('error', function (e) {
+        var el = document.getElementById('tegra-boot-msg');
+        if (el) {
+          el.style.color = '#fca5a5';
+          el.textContent = 'Error memuat skrip: ' + (e.message || 'Pastikan seluruh isi ZIP sudah diupload ke root GitHub.');
+        }
+      });
+    </script>
   </body>
 </html>
