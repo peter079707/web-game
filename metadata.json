@@ -1,6 +1,0 @@
-{
-  "name": "TEGRA 3D — Kota Zombie",
-  "description": "Game bertahan hidup open-world 3D melawan gerombolan zombie dengan kendaraan, pembangunan markas, dan sistem misi serta event modular.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
